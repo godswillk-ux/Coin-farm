@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Coin Auto Farm</string>
+    <string name="accessibility_service_label">Coin Auto Farm Service</string>
+    <string name="accessibility_service_description">Detects target reward, store, skip, and close buttons on your screen and performs automatic taps at your calibrated positions.</string>
+    <string name="notification_channel_name">Coin Auto Farm Scanner</string>
+    <string name="notification_channel_desc">Keeps Coin Auto Farm running in the background while watching for target buttons.</string>
+    <string name="notification_title_scanning">Coin Auto Farm is active</string>
+    <string name="notification_title_paused">Coin Auto Farm ready</string>
+    <string name="notification_text_scanning">Watching screen for %1$d active targets</string>
+    <string name="notification_text_paused">Tap Start on the floating dock to begin</string>
+</resources>
